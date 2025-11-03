@@ -1,0 +1,42 @@
+:root {
+  --color-black: #121212;
+  --color-accent: #34C94B;
+}
+
+.section {
+  padding: 24px;
+  background-color: var(--color-black);
+}
+
+.section-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.section-header h2 {
+  font-size: 20px;
+  font-weight: 600;
+  color: #ffffff;
+}
+
+.collapse-btn {
+  background-color: var(--color-black);
+  color: var(--color-accent);
+  border: none;
+  cursor: pointer;
+}
+
+.album-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 40px;
+  justify-content: flex-start;
+}
+
+@media (min-width: 1024px) {
+  .album-grid {
+    justify-content: flex-start;
+  }
+}

@@ -1,0 +1,19 @@
+.hero {
+  background-color: var(--color-black);
+  height: 270px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  gap: 30px;
+}
+
+.text h1 {
+  color: white;
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+}
+
+.image img {
+  display: block;
+}

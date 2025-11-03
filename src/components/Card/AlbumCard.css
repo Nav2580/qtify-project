@@ -1,0 +1,55 @@
+.album-card {
+  width: 159px;
+  height: 232px;
+  border-radius: 12px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  gap: 6px; 
+  background-color: transparent; 
+  opacity: 1;
+}
+
+.album-image-wrapper {
+  width: 100%;
+  height: 159px; 
+  position: relative;
+}
+
+.album-image {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.album-info {
+  padding: 6px;
+  background-color: #ffffff;
+  display: flex;
+  justify-content: flex-start;
+   border-bottom-left-radius: 12px;
+  border-bottom-right-radius: 12px;
+}
+
+.album-chip {
+  background-color: var(--color-black) !important;
+  color: #ffffff !important;
+  font-size: 0.75rem !important;
+  padding: 4px 8px !important;
+  font-size: 10px !important;
+}
+
+.album-title-section {
+  background-color: var(--color-black);
+  padding: 6px;
+}
+
+.album-title {
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 400;
+  text-align: left;
+}

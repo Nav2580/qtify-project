@@ -1,0 +1,38 @@
+.carousel-container {
+  position: relative;
+  width: 100%;
+  padding: 16px 0;
+}
+
+.swiper-slide {
+  display: flex;
+  justify-content: center;
+ width: 159px !important;
+  height: 232px !important;
+}
+
+.left-nav,
+.right-nav {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 10;
+  background-color: #34c94b;
+  color: white;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  user-select: none;
+}
+
+.left-nav {
+  left: 0;
+}
+
+.right-nav {
+  right: 0;
+}

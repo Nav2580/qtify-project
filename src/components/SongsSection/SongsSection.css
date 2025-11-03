@@ -1,0 +1,20 @@
+.songs-section .section-header h2 {
+  color: #ffffff;
+  font-size: 20px;
+  margin-bottom: 16px;
+}
+
+.songs-tabs .MuiTabs-indicator {
+  background-color: #34c94b;
+}
+
+.songs-tabs .MuiTab-root {
+  color: #ffffff;
+  text-transform: none;
+  font-weight: 400;
+}
+
+.songs-tabs .Mui-selected {
+  color: #ffffff !important; 
+  font-weight: 600;
+}

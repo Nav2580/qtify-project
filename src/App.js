@@ -1,23 +1,22 @@
-import logo from './logo.svg';
+import React from 'react';
+import Navbar from './components/Navbar/Navbar';
+import Hero from './components/Hero/Hero'; // <-- import Hero
+import Section from './components/Section/Section';
+import SongsSection from "./components/SongsSection/SongsSection";
 import './App.css';
+import './index.css';
 
 function App() {
+  const searchData = [];
+
   return (
     <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+      <Navbar searchData={searchData} />
+      <Hero />
+      <Section title="Top Albums" type="top" />
+      <Section title="New Albums" type="new" />
+      <SongsSection />
+      {/* Future sections can go here */}
     </div>
   );
 }
